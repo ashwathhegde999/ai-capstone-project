@@ -1,0 +1,4 @@
+- Validation rules: All input payloads must be passed through a strict type or schema validation function before processing; never trust raw parameters.
+- Error handling: API responses must always return a consistent JSON schema containing `{ success: true/false, data: {}, errors: [] }`.
+- Testing requirements: Any new logic or utility feature must include matching unit tests covering at least two negative boundary conditions.
+- Dependency rule: Prefer native Node.js core modules (e.g., using `node:test` for test runners) over adding third-party dependencies unless explicitly authorized.
